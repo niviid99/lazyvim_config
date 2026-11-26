@@ -1,12 +1,12 @@
 return {
   {
-    "Shatur/neovim-ayu",
+    "ellisonleao/gruvbox.nvim",
     lazy = true,
   },
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "ayu-mirage",
+      colorscheme = "gruvbox",
     },
   },
 }
