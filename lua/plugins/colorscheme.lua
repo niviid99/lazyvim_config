@@ -1,12 +1,12 @@
 return {
   {
-    "ellisonleao/gruvbox.nvim",
+    "bluz71/vim-moonfly-colors",
     lazy = true,
   },
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "gruvbox",
+      colorscheme = "moonfly",
     },
   },
 }
